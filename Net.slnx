@@ -1,4 +1,4 @@
 <Solution>
+  <Project Path="Lab1/Lab1.csproj" />
   <Project Path="Lab2/Lab2.csproj" Id="b1655cd3-80ee-424c-9aac-d49e4cea4058" />
-  <Project Path="Net/Lab1.csproj" />
 </Solution>

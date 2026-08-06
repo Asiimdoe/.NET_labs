@@ -2,7 +2,7 @@
 
 abstract class MusicalInstrument
 {
-    public abstract string _sound { get;  }
+    public string _sound { get; set; }
     public string _show { get; set; }
     public string _desc { get; set; }
     public string _history { get; set; }
@@ -25,22 +25,23 @@ class Skrypka : MusicalInstrument
     public Skrypka()
 
     {
-        public override string _sound => "вАаАааааа";
+        _sound = "Ааааааа";
         _show = "Це скрипка";
-        _desc = "це дерев'яний струнний смичковий музичний інструмент високого регістру, що має чотири струни, смичок та витончений корпус із резонаторними отворами";
+        _desc = "Дерев'яний струнний смичковий музичний інструмент високого регістру, що має чотири струни, смичок та витончений корпус із резонаторними отворами";
         
     }
+
     public override void Sound()
     {
         Console.WriteLine(_sound);
     }
     public override void Show()
     {
-        Console.WriteLine();
+        Console.WriteLine(_show);
     }
     public override void Desc()
     {
-        Console.WriteLine();
+        Console.WriteLine(_desc);
     }
     public override void History()
     {
@@ -51,7 +52,20 @@ class Ukulele : MusicalInstrument
 {
     public Ukulele()
     {
-        _sound = "Мммм";
+        _sound = "БриньБринь";
+    }
+    public Ukulele(string sound)
+    {
+        _sound = sound;
+    }
+    public Ukulele(string sound, string desc)
+    {
+        _sound = sound;
+        _desc = desc;
+    }
+    public Ukulele(Ukulele other)
+    {
+        other._sound = _sound;
     }
     public override void Sound()
     {
@@ -59,15 +73,15 @@ class Ukulele : MusicalInstrument
     }
     public override void Show()
     {
-        Console.WriteLine("Це скрипка");
+        Console.WriteLine();
     }
     public override void Desc()
     {
-        Console.WriteLine("це дерев'яний струнний смичковий музичний інструмент високого регістру, що має чотири струни, смичок та витончений корпус із резонаторними отворами");
+        Console.WriteLine();
     }
     public override void History()
     {
-        Console.WriteLine("Ляляля");
+        Console.WriteLine();
     }
 }
 class Program
