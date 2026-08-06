@@ -2,8 +2,6 @@
 
 abstract class MusicalInstrument
 {
-    private string number = "1";
-    public string _number { get => number ; set; }
     public string _sound { get; set; }
     public string _show { get; set; }
     public string _desc { get; set; }
@@ -67,9 +65,7 @@ class Ukulele : MusicalInstrument
     }
     public Ukulele(Ukulele other)
     {
-        _sound = other._sound;
-        _number = other._number;
-        _show = String.Concat(other._show, " номер ", ); // Думав зробити версію де кожен нащадок буде показувати його номер, типу перша скрипка 1, її дитя це 1.2, інше дитя 1.3, перша дитина 1.3.1, друге дитини 1.3 це 1.3.2 і тд, але для цього треба або масиви динамічні, або грамотно зробити структуру з сплітом і останнього мембера парснути в намбер і додати, але часу немає, треба пилити лаби
+        other._sound = _sound;
     }
     public override void Sound()
     {
