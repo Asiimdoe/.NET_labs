@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Text;
 
 abstract class MusicalInstrument
 {
@@ -53,6 +54,7 @@ class Ukulele : MusicalInstrument
     public Ukulele()
     {
         _sound = "БриньБринь";
+        
     }
     public Ukulele(string sound)
     {
@@ -63,9 +65,10 @@ class Ukulele : MusicalInstrument
         _sound = sound;
         _desc = desc;
     }
-    public Ukulele(Ukulele other)
+    public Ukulele(MusicalInstrument other)
     {
-        other._sound = _sound;
+        _sound = other._sound;
+        _desc = other._desc;
     }
     public override void Sound()
     {
@@ -73,15 +76,54 @@ class Ukulele : MusicalInstrument
     }
     public override void Show()
     {
-        Console.WriteLine();
+        Console.WriteLine(_show);
     }
     public override void Desc()
     {
-        Console.WriteLine();
+        Console.WriteLine(_desc);
     }
     public override void History()
     {
-        Console.WriteLine();
+        Console.WriteLine(_history);
+    }
+}
+class Trombon : MusicalInstrument
+{
+    public Trombon()
+    {
+        _sound = "ББбббббббб";
+        _show = "Це тромбон";
+        _desc = "мідний духовий музичний інструмент басово-тенорового регістру, головною особливістю якого є наявність рухомої куліси (висувної трубки)";
+    }
+    public Trombon(string sound)
+    {
+        _sound = sound;
+    }
+    public Trombon(string sound, string desc)
+    {
+        _sound = sound;
+        _desc = desc;
+    }
+    public Trombon(MusicalInstrument other)
+    {
+        _sound = other._sound;
+        _desc = other._desc;
+    }
+    public override void Sound()
+    {
+        Console.WriteLine(_sound);
+    }
+    public override void Show()
+    {
+        Console.WriteLine(_show);
+    }
+    public override void Desc()
+    {
+        Console.WriteLine(_desc);
+    }
+    public override void History()
+    {
+        Console.WriteLine(_history);
     }
 }
 class Program
@@ -92,7 +134,12 @@ class Program
         MusicalInstrument[] mas = new MusicalInstrument[4];
         mas[0] = new Skrypka();
         mas[1] = new Ukulele();
-        mas[0].Sound();
-        mas[1].Sound();
+        mas[2] = new Ukulele(mas[1]);
+        for (int i = 0; i < mas.Length; i++)
+        {
+            if (mas[i] != null){
+                mas[i].ShowInfo();
+            }
+        }
     }
 }
