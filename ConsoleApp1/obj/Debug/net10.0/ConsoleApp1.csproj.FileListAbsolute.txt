@@ -16,3 +16,4 @@ C:\Users\Asiimdoe\source\repos\Lab2\ConsoleApp1\obj\Debug\net10.0\refint\Console
 C:\Users\Asiimdoe\source\repos\Lab2\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
 C:\Users\Asiimdoe\source\repos\Lab2\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
 C:\Users\Asiimdoe\source\repos\Lab2\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+C:\Users\Asiimdoe\source\repos\Lab2\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.sourcelink.json

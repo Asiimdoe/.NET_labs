@@ -9,3 +9,4 @@ C:\Users\Asiimdoe\source\repos\Lab2\Lab2\obj\Debug\net10.0\Lab2.dll
 C:\Users\Asiimdoe\source\repos\Lab2\Lab2\obj\Debug\net10.0\refint\Lab2.dll
 C:\Users\Asiimdoe\source\repos\Lab2\Lab2\obj\Debug\net10.0\Lab2.pdb
 C:\Users\Asiimdoe\source\repos\Lab2\Lab2\obj\Debug\net10.0\ref\Lab2.dll
+C:\Users\Asiimdoe\source\repos\Lab2\Lab2\obj\Debug\net10.0\Lab2.sourcelink.json

@@ -1,22 +1,51 @@
 ﻿namespace Lab2
 {
-    public class ATM
+    public class General
     {
-        private int money=123;
-        private int[] id;
-
-        public int[] _id { get => id; set; }
-        public int _money { get => money; set => money = _money; }
+        private int _money=123;
+        public int money { get => _money; set => _money = value ; }
+        
     }
-    public class Person : ATM
+    public class ATM : General
     {
-        public Person(int money)
+        private int[] _id;
+        public int[] id { get => _id; set; }
+        public ATM(int amount)
         {
-            _money = money;
+            Console.WriteLine(money);
+            money = amount;
+            Console.WriteLine("{0} {1}", amount, money);
         }
         public void test()
         {
-            Console.WriteLine(this._money);
+            Console.WriteLine(money);
+        }
+        public void Operation(Person person, int amount, string operation)
+        {
+            if (operation == "Deposit")
+            {
+            
+                person.money -= amount;
+                this.money += amount;
+            }
+            else if (operation == "Withdrawal")
+            {
+
+            }
+        }
+    }
+    
+    public class Person : General
+    {
+        public Person(int amount)
+        {
+            Console.WriteLine(money);
+            money = amount;
+            Console.WriteLine("{0} {1}", amount, money);
+        }
+        public void test()
+        {
+            Console.WriteLine(money);
         }
     }
 
