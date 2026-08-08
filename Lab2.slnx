@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="1dc2fcee-c59d-4586-8743-f50c93085a0e" />
+  <Project Path="Lab2/Lab2.csproj" />
+  <Project Path="WpfApp1/WpfApp1.csproj" Id="2da95808-5ab6-432f-bdeb-3b4ed8f643e9" />
+</Solution>
