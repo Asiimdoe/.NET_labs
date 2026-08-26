@@ -5,11 +5,24 @@
       "Lab2/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Names_generator": "1.0.0"
+        },
         "compile": {
           "bin/placeholder/Lab2.dll": {}
         },
         "runtime": {
           "bin/placeholder/Lab2.dll": {}
+        }
+      },
+      "Names_generator/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Names_generator.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Names_generator.dll": {}
         }
       }
     }
@@ -19,6 +32,11 @@
       "type": "project",
       "path": "../Lab2/Lab2.csproj",
       "msbuildProject": "../Lab2/Lab2.csproj"
+    },
+    "Names_generator/1.0.0": {
+      "type": "project",
+      "path": "../Names_generator/Names_generator.csproj",
+      "msbuildProject": "../Names_generator/Names_generator.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -70,7 +88,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -92,7 +110,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

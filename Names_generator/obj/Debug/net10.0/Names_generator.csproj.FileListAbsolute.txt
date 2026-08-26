@@ -1,0 +1,12 @@
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\bin\Debug\net10.0\Names_generator.deps.json
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\bin\Debug\net10.0\Names_generator.dll
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\bin\Debug\net10.0\Names_generator.pdb
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.AssemblyInfoInputs.cache
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.AssemblyInfo.cs
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.csproj.CoreCompileInputs.cache
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.sourcelink.json
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.dll
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\refint\Names_generator.dll
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.pdb
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\ref\Names_generator.dll

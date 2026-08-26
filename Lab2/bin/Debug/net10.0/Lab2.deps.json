@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "Lab2/1.0.0": {
+        "dependencies": {
+          "Names_generator": "1.0.0"
+        },
         "runtime": {
           "Lab2.dll": {}
+        }
+      },
+      "Names_generator/1.0.0": {
+        "runtime": {
+          "Names_generator.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "Lab2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Names_generator/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

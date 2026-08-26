@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Names_generator\Names_generator.csproj" />
+  </ItemGroup>
+
 </Project>
