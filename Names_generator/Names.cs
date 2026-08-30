@@ -15,7 +15,8 @@ namespace Names_generator
         string name;
 
         Random rng = new Random();
-
+        int rng_reset=2;
+        string rng_decision;
         public string Generate_first_name(string sex)
         {
             if (sex == "m")
@@ -27,6 +28,16 @@ namespace Names_generator
             {
                 first_names_f = string_first_names_f.Split("\r\n");
                 name = first_names_f[rng.Next(0, first_names_f.Length)];
+            }
+            else if (sex == "r")
+            {
+                if (rng_reset == 2)
+                {
+                    rng_decision = rng.Next(0, 2) == 0 ? "m" : "f";
+                    rng_reset = 0;
+                }
+                name = Generate_first_name(rng_decision);
+                rng_reset++;
             }
             else
             {
@@ -45,6 +56,16 @@ namespace Names_generator
             {
                 second_names_f = string_second_names_f.Split("\r\n");
                 name = second_names_f[rng.Next(0, second_names_f.Length)];
+            }
+            else if (sex == "r")
+            {
+                if (rng_reset == 2)
+                {
+                    rng_decision = rng.Next(0, 2) == 0 ? "m" : "f";
+                    rng_reset = 0;
+                }
+                name = Generate_second_name(rng_decision);
+                rng_reset++;
             }
             else
             {

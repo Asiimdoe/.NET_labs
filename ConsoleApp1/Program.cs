@@ -13,7 +13,7 @@ public class Program
         Names names = new Names();
         for (int i = 0; i < 10; i++)
         {
-            accounts.Add( new Account(rng.Next(0,99999999),names.Generate_first_name(""),names.Generate_second_name("")));
+            accounts.Add( new Account(rng.Next(0,99999999),names.Generate_first_name("r"),names.Generate_second_name("r")));
             Console.WriteLine(accounts[i]._full_name);
         }
     }
