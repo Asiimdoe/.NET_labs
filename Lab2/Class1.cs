@@ -7,7 +7,8 @@ namespace Lab2
 {
     public class Account
     {
-        private int _money; 
+        private int _money;
+        public int _pin { get; set; }
         public int money { get => _money; set => _money = value ; }
         public string _first_name { get; set; }
         public string _second_name {  get; set; }
@@ -34,6 +35,11 @@ namespace Lab2
     }
     public class ATM 
     {
+        public event EventHandler withdraww;
+        public event EventHandler depositt;
+        public event EventHandler authenticatee;
+        public event EventHandler balancee;
+
         private long _money = 123;
         public long money { get => _money; set => _money = value; }
 
@@ -47,7 +53,7 @@ namespace Lab2
         }
         public void ShowBalance()
         {
-            //Console.WriteLine(money);
+            balancee?.Invoke(this,EventArgs.Empty);
         }
         public void Withdrawal(int amount)
         {

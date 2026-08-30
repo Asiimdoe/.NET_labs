@@ -1,5 +1,5 @@
 ﻿using System.Xml.Linq;
-
+//Options for generate == {"m","f","r",""};
 namespace Names_generator
 {
     public class Names
