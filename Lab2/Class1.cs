@@ -5,33 +5,36 @@ using System.Runtime.ExceptionServices;
 
 namespace Lab2
 {
-    
     public class Account
     {
-        private int _money;
+        private int _money; 
         public int money { get => _money; set => _money = value ; }
-        public string first_name { get; set; }
-        public string second_name {  get; set; }
-        public string full_name { get; set => string.Join(" ", first_name, second_name); }
-        public Account(int amount, string full_name)
+        public string _first_name { get; set; }
+        public string _second_name {  get; set; }
+        public string _full_name { get => string.Join(" ", _first_name, _second_name); }
+        public long _number { get; init; }
+        public Account(int amount, string first_name, string second_name)
         {
+            Random rnd = new Random();
             money = amount;
-            
+            _first_name = first_name;
+            _second_name = second_name;
+            _number = rnd.NextInt64(1000000000000000, 9999999999999999);
         }
         
     }
     public class ATM 
     {
-        private int _money = 123;
-        public int money { get => _money; set => _money = value; }
+        private long _money = 123;
+        public long money { get => _money; set => _money = value; }
 
         private int[] _id;
-        public int[] id { get => _id; set; }    
-        public ATM(int amount)
+        public int[] id { get => _id; set => _id = value; }    
+        public ATM(long amount)
         {
             Console.WriteLine(money);
             money = amount;
-            Console.WriteLine("{0} {1}", amount, money);
+            Console.WriteLine($"{amount} {money}");
         }
         public void ShowBalance()
         {
@@ -49,23 +52,16 @@ namespace Lab2
             }
             else if (operation == "Withdrawal")
             {
-                
+
             }
         }
     }
     
-    //public class Person
-    //{
-    //    public Person(int amount)
-    //    {
-    //        Console.WriteLine(money);
-    //        money = amount;
-    //        Console.WriteLine("{0} {1}", amount, money);
-    //    }
-    //    public void test()
-    //    {
-    //        Console.WriteLine(money);
-    //    }
-    //}
+    public class Bank()
+    {
+        public event EventHandler Operations;
 
+        public string name { get; set; }
+        public ATM[] ATMs { get; set; }
+    }
 }

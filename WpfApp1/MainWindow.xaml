@@ -6,5 +6,7 @@
         xmlns:local="clr-namespace:WpfApp1"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid/>
+    <Grid>
+        <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="329,359,0,0" VerticalAlignment="Top"/>
+    </Grid>
 </Window>
