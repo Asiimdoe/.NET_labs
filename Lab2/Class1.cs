@@ -21,7 +21,16 @@ namespace Lab2
             _second_name = second_name;
             _number = rnd.NextInt64(1000000000000000, 9999999999999999);
         }
-        
+        public void Withdrawal(int amount)
+        {
+            this.money -= amount;
+        }
+        public void Deposit(int amount)
+        {
+            this.money += amount;
+        }
+
+
     }
     public class ATM 
     {
@@ -38,22 +47,15 @@ namespace Lab2
         }
         public void ShowBalance()
         {
-            Console.WriteLine(money);
+            //Console.WriteLine(money);
         }
-        public void Operation(Account person, int amount, string operation)
+        public void Withdrawal(int amount)
         {
-            if (operation == "Deposit")
-            {
-                if (money > amount)
-                {
-                    person.money -= amount;
-                    this.money += amount;
-                }
-            }
-            else if (operation == "Withdrawal")
-            {
-
-            }
+            this.money -= amount;
+        }
+        public void Deposit(int amount)
+        {
+            this.money += amount;
         }
     }
     

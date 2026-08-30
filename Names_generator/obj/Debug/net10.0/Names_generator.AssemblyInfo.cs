@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Names_generator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d3373715c687c70e830b52182f1f389f176e22d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bfec6d463fd2eca4b15e5cdf17caf64a815e0f6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Names_generator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Names_generator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

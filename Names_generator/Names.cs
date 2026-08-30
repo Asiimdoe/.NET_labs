@@ -14,19 +14,23 @@ namespace Names_generator
         public string[] second_names_f;
         string name;
 
-        Random rnd = new Random();
+        Random rng = new Random();
 
         public string Generate_first_name(string sex)
         {
             if (sex == "m")
             {
                 first_names_m = string_first_names_m.Split("\r\n");
-                name = first_names_m[rnd.Next(0,first_names_m.Length)];
+                name = first_names_m[rng.Next(0,first_names_m.Length)];
             }
             else if (sex == "f")
             {
                 first_names_f = string_first_names_f.Split("\r\n");
-                name = first_names_f[rnd.Next(0, first_names_f.Length)];
+                name = first_names_f[rng.Next(0, first_names_f.Length)];
+            }
+            else
+            {
+                name = rng.Next(0, 2) == 0 ? Generate_first_name("m") : Generate_first_name("f");
             }
             return name;
         }
@@ -35,12 +39,16 @@ namespace Names_generator
             if (sex == "m")
             {
                 second_names_m = string_second_names_m.Split("\r\n");
-                name = second_names_m[rnd.Next(0, second_names_m.Length)];
+                name = second_names_m[rng.Next(0, second_names_m.Length)];
             }
             else if (sex == "f")
             {
                 second_names_f = string_second_names_f.Split("\r\n");
-                name = second_names_f[rnd.Next(0, second_names_f.Length)];
+                name = second_names_f[rng.Next(0, second_names_f.Length)];
+            }
+            else
+            {
+                name = rng.Next(0, 2) == 0 ? Generate_second_name("m") : Generate_second_name("f");
             }
             return name;
         }
@@ -53,6 +61,10 @@ namespace Names_generator
             else if (sex == "f")
             {
                 name = string.Join(" ", Generate_first_name("f"), Generate_second_name("f"));
+            }
+            else
+            {
+                name = rng.Next(0, 2) == 0 ? Generate_full_name("m") : Generate_full_name("f");
             }
             return name;
         }
