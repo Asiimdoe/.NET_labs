@@ -12,30 +12,47 @@ namespace Names_generator
         public string[] first_names_f;
         public string[] second_names_m;
         public string[] second_names_f;
+        string name;
+
         Random rnd = new Random();
 
         public string Generate_first_name(string sex)
         {
             if (sex == "m")
             {
-                
+                first_names_m = string_first_names_m.Split("\r\n");
+                name = first_names_m[rnd.Next(0,first_names_m.Length)];
             }
-                return "0";
+            else if (sex == "f")
+            {
+                first_names_f = string_first_names_f.Split("\r\n");
+                name = first_names_f[rnd.Next(0, first_names_f.Length)];
+            }
+            return name;
+        }
+        public string Generate_second_name(string sex)
+        {
+            if (sex == "m")
+            {
+                second_names_m = string_second_names_m.Split("\r\n");
+                name = second_names_m[rnd.Next(0, second_names_m.Length)];
+            }
+            else if (sex == "f")
+            {
+                second_names_f = string_second_names_f.Split("\r\n");
+                name = second_names_f[rnd.Next(0, second_names_f.Length)];
+            }
+            return name;
         }
         public string Generate_full_name(string sex)
         {
-            string name;
             if (sex == "m")
             {
-                first_names_m = string_first_names_m.Split("\r\n");
-                second_names_m = string_second_names_m.Split("\r\n");
-                name = string.Join(" ",first_names_m[rnd.Next(0, first_names_m.Length)], second_names_m[rnd.Next(0, second_names_m.Length)]) ;
+                name = string.Join(" ",Generate_first_name("m"),Generate_second_name("m"));
             }
-            else
+            else if (sex == "f")
             {
-                first_names_f = string_first_names_f.Split("\r\n");
-                second_names_f = string_second_names_f.Split("\r\n");
-                name = string.Join(" ", first_names_f[rnd.Next(0, first_names_f.Length)], second_names_f[rnd.Next(0, second_names_f.Length)]);
+                name = string.Join(" ", Generate_first_name("f"), Generate_second_name("f"));
             }
             return name;
         }
