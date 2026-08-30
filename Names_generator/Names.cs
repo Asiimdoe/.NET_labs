@@ -12,10 +12,19 @@ namespace Names_generator
         public string[] first_names_f;
         public string[] second_names_m;
         public string[] second_names_f;
-        public string Generate(string sex)
+        Random rnd = new Random();
+
+        public string Generate_first_name(string sex)
+        {
+            if (sex == "m")
+            {
+                
+            }
+                return "0";
+        }
+        public string Generate_full_name(string sex)
         {
             string name;
-            Random rnd = new Random();
             if (sex == "m")
             {
                 first_names_m = string_first_names_m.Split("\r\n");

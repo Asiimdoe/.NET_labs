@@ -1,5 +1,6 @@
 ﻿using System.Net.Mail;
 using System.Runtime.CompilerServices;
+using System.Runtime.ExceptionServices;
 
 
 namespace Lab2
@@ -7,11 +8,15 @@ namespace Lab2
     
     public class Account
     {
-        private int _money=123;
+        private int _money;
         public int money { get => _money; set => _money = value ; }
-        public Account(int amount)
+        public string first_name { get; set; }
+        public string second_name {  get; set; }
+        public string full_name { get; set => string.Join(" ", first_name, second_name); }
+        public Account(int amount, string full_name)
         {
             money = amount;
+            
         }
         
     }
@@ -21,7 +26,7 @@ namespace Lab2
         public int money { get => _money; set => _money = value; }
 
         private int[] _id;
-        public int[] id { get => _id; set; }
+        public int[] id { get => _id; set; }    
         public ATM(int amount)
         {
             Console.WriteLine(money);
