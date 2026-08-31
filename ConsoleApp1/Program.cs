@@ -7,6 +7,7 @@ public class Program
     public event EventHandler Operations;
     static public void Main(string[] args)
     {
+        bool start = true;
         Console.OutputEncoding = Encoding.UTF8;
         List<Account> accounts = new List<Account>();
         Random rng = new Random();
@@ -15,6 +16,10 @@ public class Program
         {
             accounts.Add( new Account(rng.Next(0,99999999),names.Generate_first_name("r"),names.Generate_second_name("r")));
             Console.WriteLine(accounts[i]._full_name);
+        }
+        while (start == true)
+        {
+            
         }
     }
 }

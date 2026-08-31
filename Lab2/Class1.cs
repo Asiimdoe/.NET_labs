@@ -22,17 +22,8 @@ namespace Lab2
             _second_name = second_name;
             _number = rnd.NextInt64(1000000000000000, 9999999999999999);
         }
-        public void Withdrawal(int amount)
-        {
-            this.money -= amount;
-        }
-        public void Deposit(int amount)
-        {
-            this.money += amount;
-        }
-
-
     }
+
     public class ATM 
     {
         public event EventHandler withdraww;
@@ -55,13 +46,27 @@ namespace Lab2
         {
             balancee?.Invoke(this,EventArgs.Empty);
         }
-        public void Withdrawal(int amount)
+        public void Withdrawal(int amount,Account account)
         {
-            this.money -= amount;
+            if (this.money >= amount)
+            {
+                this.money -= amount;
+                account.money += amount;
+                withdraww?.Invoke(this,EventArgs.Empty);
+            }
         }
-        public void Deposit(int amount)
+        public void Deposit(int amount,Account account)
         {
-            this.money += amount;
+            if (account.money >= amount)
+            {
+                account.money -= amount;
+                this.money += amount;
+                depositt?.Invoke(this,EventArgs.Empty);
+            }
+        }
+        private void Operations()
+        {
+
         }
     }
     
