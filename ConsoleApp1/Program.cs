@@ -1,5 +1,6 @@
 ﻿using Lab2;
 using Names_generator;
+using System.Diagnostics.Tracing;
 using System.Text;
 
 public class Program
@@ -19,7 +20,13 @@ public class Program
         }
         while (start == true)
         {
-            
+            char[] letters = "test,\rhello".ToCharArray();
+            for (int i = 0; i < letters.Length; i++)
+            {
+                Console.Write($"{letters[i]}");
+                Thread.Sleep(100);
+            }
+            start = false;
         }
     }
 }

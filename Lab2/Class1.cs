@@ -1,6 +1,7 @@
 ﻿using System.Net.Mail;
 using System.Runtime.CompilerServices;
 using System.Runtime.ExceptionServices;
+using System.Security.Cryptography.X509Certificates;
 
 
 namespace Lab2
@@ -23,13 +24,26 @@ namespace Lab2
             _number = rnd.NextInt64(1000000000000000, 9999999999999999);
         }
     }
+    public class Message : EventArgs
+    {
+        public string _type {  get; }
+        public string _message { get; }
 
+        public Message(string _type, string _message)
+        {
+            if (_type == "show_balance")
+            {
+                _message = $"";
+                
+            }
+        }
+    }
     public class ATM 
     {
-        public event EventHandler withdraww;
-        public event EventHandler depositt;
-        public event EventHandler authenticatee;
-        public event EventHandler balancee;
+        public event EventHandler<Message> Withdraww;
+        public event EventHandler<Message> Depositt;
+        public event EventHandler<Message> Authenticatee;
+        public event EventHandler<Message> Balancee;
 
         private long _money = 123;
         public long money { get => _money; set => _money = value; }
@@ -38,13 +52,11 @@ namespace Lab2
         public int[] id { get => _id; set => _id = value; }    
         public ATM(long amount)
         {
-            Console.WriteLine(money);
             money = amount;
-            Console.WriteLine($"{amount} {money}");
         }
-        public void ShowBalance()
+        public void ShowBalance(Account account)
         {
-            balancee?.Invoke(this,EventArgs.Empty);
+            Balancee?.Invoke(this, new Message($"Ваш баланс: {account.money}"));
         }
         public void Withdrawal(int amount,Account account)
         {
@@ -52,7 +64,7 @@ namespace Lab2
             {
                 this.money -= amount;
                 account.money += amount;
-                withdraww?.Invoke(this,EventArgs.Empty);
+                Withdraww?.Invoke(this,new Message(""));
             }
         }
         public void Deposit(int amount,Account account)
@@ -61,7 +73,7 @@ namespace Lab2
             {
                 account.money -= amount;
                 this.money += amount;
-                depositt?.Invoke(this,EventArgs.Empty);
+                Depositt?.Invoke(this,new Message($"Внесена сума: {amount}"));
             }
         }
         private void Operations()
