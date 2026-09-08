@@ -18,6 +18,7 @@ namespace Lab2
         public Account(int amount, string first_name, string second_name)
         {
             Random rnd = new Random();
+            _pin = rnd.Next(0, 999);
             money = amount;
             _first_name = first_name;
             _second_name = second_name;
@@ -33,17 +34,19 @@ namespace Lab2
         {
             if (_type == "show_balance")
             {
-                _message = $"";
-                
+                _message = $"Ваш баланс {_message}";
+            }else if( _type == "withdraw")
+            {
+                _message = $"Виведено {_message}";
+            }else if(_type == "deposit")
+            {
+                _message = $"Покладено на рахунок {_message}";
             }
         }
     }
     public class ATM 
     {
-        public event EventHandler<Message> Withdraww;
-        public event EventHandler<Message> Depositt;
-        public event EventHandler<Message> Authenticatee;
-        public event EventHandler<Message> Balancee;
+        public event EventHandler<Message> Operation;
 
         private long _money = 123;
         public long money { get => _money; set => _money = value; }
@@ -56,7 +59,7 @@ namespace Lab2
         }
         public void ShowBalance(Account account)
         {
-            Balancee?.Invoke(this, new Message($"Ваш баланс: {account.money}"));
+            Operation?.Invoke(this, new Message("show_balance",$"{account.money}"));
         }
         public void Withdrawal(int amount,Account account)
         {
@@ -64,7 +67,7 @@ namespace Lab2
             {
                 this.money -= amount;
                 account.money += amount;
-                Withdraww?.Invoke(this,new Message(""));
+                Operation?.Invoke(this,new Message("withdraw",$"{amount}"));
             }
         }
         public void Deposit(int amount,Account account)
@@ -73,12 +76,12 @@ namespace Lab2
             {
                 account.money -= amount;
                 this.money += amount;
-                Depositt?.Invoke(this,new Message($"Внесена сума: {amount}"));
+                Operation?.Invoke(this,new Message("deposit",$"{amount}"));
             }
         }
-        private void Operations()
+        public void Transfer(int amount,Account from, Account to)
         {
-
+            
         }
     }
     
