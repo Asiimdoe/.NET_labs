@@ -89,6 +89,5 @@ namespace Names_generator
             }
             return name;
         }
-
     }
 }

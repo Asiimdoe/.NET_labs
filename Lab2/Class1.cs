@@ -25,12 +25,12 @@ namespace Lab2
             _number = rnd.NextInt64(1000000000000000, 9999999999999999);
         }
     }
-    public class Message : EventArgs
+    public class MessageArgs : EventArgs
     {
         public string _type {  get; }
         public string _message { get; }
 
-        public Message(string _type, string _message)
+        public MessageArgs(string _type, string _message)
         {
             if (_type == "show_balance")
             {
@@ -41,6 +41,12 @@ namespace Lab2
             }else if(_type == "deposit")
             {
                 _message = $"Покладено на рахунок {_message}";
+            }else if(_type == "fail_broke")
+            {
+                _message = "На картці недостатньо коштів";
+            }else if(_type == "fail_wrong")
+            {
+                _message = "Такої картки не існує";
             }
         }
     }
