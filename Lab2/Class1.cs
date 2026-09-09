@@ -52,7 +52,7 @@ namespace Lab2
     }
     public class ATM 
     {
-        public event EventHandler<Message> Operation;
+        public event EventHandler<MessageArgs> Operation;
 
         private long _money = 123;
         public long money { get => _money; set => _money = value; }
@@ -65,7 +65,7 @@ namespace Lab2
         }
         public void ShowBalance(Account account)
         {
-            Operation?.Invoke(this, new Message("show_balance",$"{account.money}"));
+            this.Operation?.Invoke(this, new MessageArgs("show_balance",$"{account.money}"));
         }
         public void Withdrawal(int amount,Account account)
         {
@@ -73,7 +73,7 @@ namespace Lab2
             {
                 this.money -= amount;
                 account.money += amount;
-                Operation?.Invoke(this,new Message("withdraw",$"{amount}"));
+                this.Operation?.Invoke(this,new MessageArgs("withdraw",$"{amount}"));
             }
         }
         public void Deposit(int amount,Account account)
@@ -82,7 +82,7 @@ namespace Lab2
             {
                 account.money -= amount;
                 this.money += amount;
-                Operation?.Invoke(this,new Message("deposit",$"{amount}"));
+                this.Operation?.Invoke(this,new MessageArgs("deposit",$"{amount}"));
             }
         }
         public void Transfer(int amount,Account from, Account to)

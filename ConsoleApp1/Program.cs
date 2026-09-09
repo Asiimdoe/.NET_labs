@@ -9,14 +9,13 @@ public class Program
 {
     static public void Main(string[] args)
     {
-
-        EventHandler<Message> Operations;
-        Operations += testt;
         bool start = true;
         Console.OutputEncoding = Encoding.UTF8;
         List<Account> accounts = new List<Account>();
         Random rng = new Random();
         Names names = new Names();
+        ATM atm = new ATM(3000000000000);
+        atm.Operation += testt;
         for (int i = 0; i < 10; i++)
         {
 
@@ -25,17 +24,19 @@ public class Program
         }
         while (start == true)
         {
-            char[] letters = "\rtest,\rhello".ToCharArray();
-            for (int i = 0; i < letters.Length; i++)
-            {
-                Console.Write($"{letters[i]}");
+            //char[] letters = "\rtest,\rhello".ToCharArray();
+            //for (int i = 0; i < letters.Length; i++)
+            //{
+            //    Console.Write($"{letters[i]}");
                 
-                Thread.Sleep(100);
-            }
-            start = true;
+            //    Thread.Sleep(100);
+            //}
+            atm.Withdrawal(200, accounts[0]);
+            //start = false;
         }
     }
-    static void testt(Message message)
+
+    static void testt(object e, MessageArgs message)
     {
         Console.WriteLine(message);
     }
