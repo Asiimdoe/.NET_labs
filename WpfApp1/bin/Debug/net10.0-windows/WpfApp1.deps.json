@@ -7,14 +7,47 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "WpfApp1/1.0.0": {
+        "dependencies": {
+          "Lab2": "1.0.0",
+          "Names_generator": "1.0.0"
+        },
         "runtime": {
           "WpfApp1.dll": {}
+        }
+      },
+      "Lab2/1.0.0": {
+        "dependencies": {
+          "Names_generator": "1.0.0"
+        },
+        "runtime": {
+          "Lab2.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Names_generator/1.0.0": {
+        "runtime": {
+          "Names_generator.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "WpfApp1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Names_generator/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

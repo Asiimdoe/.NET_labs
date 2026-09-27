@@ -1,11 +1,49 @@
 {
   "version": 4,
   "targets": {
-    "net10.0-windows": {}
+    "net10.0-windows": {
+      "Lab2/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Names_generator": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Lab2.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab2.dll": {}
+        }
+      },
+      "Names_generator/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Names_generator.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Names_generator.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Lab2/1.0.0": {
+      "type": "project",
+      "path": "../Lab2/Lab2.csproj",
+      "msbuildProject": "../Lab2/Lab2.csproj"
+    },
+    "Names_generator/1.0.0": {
+      "type": "project",
+      "path": "../Names_generator/Names_generator.csproj",
+      "msbuildProject": "../Names_generator/Names_generator.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0-windows": []
+    "net10.0-windows": [
+      "Lab2 >= 1.0.0",
+      "Names_generator >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\Asiimdoe\\.nuget\\packages\\": {}
@@ -34,7 +72,14 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\Asiimdoe\\source\\repos\\Lab2\\Lab2\\Lab2.csproj": {
+              "projectPath": "C:\\Users\\Asiimdoe\\source\\repos\\Lab2\\Lab2\\Lab2.csproj"
+            },
+            "C:\\Users\\Asiimdoe\\source\\repos\\Lab2\\Names_generator\\Names_generator.csproj": {
+              "projectPath": "C:\\Users\\Asiimdoe\\source\\repos\\Lab2\\Names_generator\\Names_generator.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

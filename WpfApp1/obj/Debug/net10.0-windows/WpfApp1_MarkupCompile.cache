@@ -1,5 +1,5 @@
 ﻿WpfApp1
-1.0.0.0
+
 
 winexe
 C#
@@ -12,9 +12,9 @@ TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_O
 C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\App.xaml
 11407045341
 
-6-1586240394
-206890450207
+31875996861
+208-1138299209
 MainWindow.xaml;
 
-True
+False
 
