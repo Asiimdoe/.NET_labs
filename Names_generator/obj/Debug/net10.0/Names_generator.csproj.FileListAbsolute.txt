@@ -10,3 +10,4 @@ C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_gene
 C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\refint\Names_generator.dll
 C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_generator.pdb
 C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\ref\Names_generator.dll
+C:\Users\Asiimdoe\source\repos\Lab2\Names_generator\obj\Debug\net10.0\Names_ge.0A62CA0E.Up2Date

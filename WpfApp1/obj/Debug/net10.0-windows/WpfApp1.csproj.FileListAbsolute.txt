@@ -24,3 +24,6 @@ C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\bin\Debug\net10.0-windows\Lab2.pdb
 C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\bin\Debug\net10.0-windows\Names_generator.pdb
 C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\obj\Debug\net10.0-windows\WpfApp1.csproj.AssemblyReference.cache
 C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\obj\Debug\net10.0-windows\WpfApp1.csproj.Up2Date
+C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\obj\Debug\net10.0-windows\Window1.g.cs
+C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\obj\Debug\net10.0-windows\WpfApp1_MarkupCompile.lref
+C:\Users\Asiimdoe\source\repos\Lab2\WpfApp1\obj\Debug\net10.0-windows\Window1.baml

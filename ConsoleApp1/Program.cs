@@ -14,11 +14,11 @@ public class Program
         List<Account> accounts = new List<Account>();
         Random rng = new Random();
         Names names = new Names();
-        ATM atm = new ATM(3000, accounts);
+        ATM atm = new ATM(939393, accounts);
         atm.Operation += testt;
         for (int i = 0; i < 10; i++)
         {
-            accounts.Add(new Account(rng.Next(0, 99999999), names.Generate_first_name("r"), names.Generate_second_name("r")));
+            accounts.Add(new Account(rng.Next(0, 99999), names.Generate_first_name("r"), names.Generate_second_name("r")));
             Console.WriteLine($"{accounts[i]._full_name} | {accounts[i]._number} | PIN {accounts[i]._pin}");
         }
         Console.Write("\nВставте картку (номер): ");
