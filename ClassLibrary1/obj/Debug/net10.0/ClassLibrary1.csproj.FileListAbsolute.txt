@@ -10,3 +10,4 @@ C:\Users\Asiimdoe\source\repos\Lab3\ClassLibrary1\obj\Debug\net10.0\refint\Class
 C:\Users\Asiimdoe\source\repos\Lab3\ClassLibrary1\obj\Debug\net10.0\ClassLibrary1.pdb
 C:\Users\Asiimdoe\source\repos\Lab3\ClassLibrary1\obj\Debug\net10.0\ref\ClassLibrary1.dll
 C:\Users\Asiimdoe\source\repos\Lab3\ClassLibrary1\obj\Debug\net10.0\ClassLib.E736BF3C.Up2Date
+C:\Users\Asiimdoe\source\repos\Lab3\ClassLibrary1\obj\Debug\net10.0\ClassLibrary1.sourcelink.json

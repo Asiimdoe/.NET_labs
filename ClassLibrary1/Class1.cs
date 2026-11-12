@@ -12,5 +12,15 @@
             }
             return counter;
         }
+        public static string Invert(this string str)
+        {
+            char[] list_str = str.ToCharArray();
+            string new_str = "";
+            for (int i = str.Count()-1; i >= 0;  i--)
+            {
+                new_str+=list_str[i];
+            }
+            return new_str;
+        }
     }
 }

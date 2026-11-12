@@ -16,3 +16,4 @@ C:\Users\Asiimdoe\source\repos\Lab3\Lab3\obj\Debug\net10.0\refint\Lab3.dll
 C:\Users\Asiimdoe\source\repos\Lab3\Lab3\obj\Debug\net10.0\Lab3.pdb
 C:\Users\Asiimdoe\source\repos\Lab3\Lab3\obj\Debug\net10.0\Lab3.genruntimeconfig.cache
 C:\Users\Asiimdoe\source\repos\Lab3\Lab3\obj\Debug\net10.0\ref\Lab3.dll
+C:\Users\Asiimdoe\source\repos\Lab3\Lab3\obj\Debug\net10.0\Lab3.sourcelink.json
