@@ -1,4 +1,7 @@
-﻿namespace ClassLibrary1
+﻿using System.Runtime.CompilerServices;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace ClassLibrary1
 {
     public static class StringExtension
     {
@@ -16,11 +19,23 @@
         {
             char[] list_str = str.ToCharArray();
             string new_str = "";
-            for (int i = str.Count()-1; i >= 0;  i--)
+            for (int i = str.Count() - 1; i >= 0; i--)
             {
-                new_str+=list_str[i];
+                new_str += list_str[i];
             }
             return new_str;
+        }
+    }
+
+    public static class ArrayExtension
+    {
+        public static int Countt(this Array list, object value) {
+            int amount = 0;
+            if (list[0] == value)
+            {
+                amount++;
+            }
+            return amount;
         }
     }
 }
