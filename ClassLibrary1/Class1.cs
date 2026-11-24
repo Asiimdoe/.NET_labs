@@ -31,11 +31,37 @@ namespace ClassLibrary1
     {
         public static int Countt(this Array list, object value) {
             int amount = 0;
-            if (list[0] == value)
-            {
-                amount++;
+            for (int i=0; i < list.Length; i++){
+                if (list.GetValue(i).Equals(value))
+                {
+                    amount++;
+                }
+                //if (list.GetValue(i) == value) // Цікаво чому воно не працює, як бачу з тестів, не працює з непосилальними типами
+                //{
+                //    amount++;
+                //}
             }
+            
             return amount;
+        }
+        public static Array Unique(this Array list)
+        {
+            Array unique = Array.CreateInstance(list.GetType(), list.Length);
+            int index = 0;
+            for (int i = 0; i < list.Length; i++)
+            {
+                for (int j = 0; j < list.Length; j++)
+                {
+                    if (list.GetValue(i).Equals(unique.GetValue(j))==false)
+                    {
+                        list.SetValue(list.GetValue(i), index++);
+                        break;
+                    }
+                }
+            }
+
+            return list;
+
         }
     }
 }
