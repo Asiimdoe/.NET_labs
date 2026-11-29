@@ -26,10 +26,15 @@ namespace ClassLibrary1
             return new_str;
         }
     }
-
-    public static class ArrayExtension
+    public class AnyArray<T> where T : struct 
     {
-        public static int Countt(this Array list, object value) {
+        T[] list { get; set; }
+        AnyArray() { }
+
+    }
+    public static class ArrayExtension<T>
+    {
+        public static T[] Countt(this T[] list, object value) {
             int amount = 0;
             for (int i=0; i < list.Length; i++){
                 if (list.GetValue(i).Equals(value))
