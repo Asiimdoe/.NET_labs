@@ -26,18 +26,21 @@ namespace ClassLibrary1
             return new_str;
         }
     }
-    public class AnyArray<T> where T : struct 
+    public class List<T>  
     {
-        T[] list { get; set; }
-        AnyArray() { }
+        List() { }
 
     }
-    public static class ArrayExtension<T>
+    public static class AnyArrayExtension<T>
     {
-        public static T[] Countt(this T[] list, object value) {
+
+    }
+    public static class ArrayExtension
+    {
+        public static int Countt<T>(this T[] list, object value) {
             int amount = 0;
             for (int i=0; i < list.Length; i++){
-                if (list.GetValue(i).Equals(value))
+                if (list[i].Equals(value))
                 {
                     amount++;
                 }
@@ -49,24 +52,19 @@ namespace ClassLibrary1
             
             return amount;
         }
-        public static Array Unique(this Array list)
+        public static void Unique<T>(this T[] list, out T[]list2)
         {
-            Array unique = Array.CreateInstance(list.GetType(), list.Length);
-            int index = 0;
+            T[] unique = new T[list.Length];
+            int index=0;
             for (int i = 0; i < list.Length; i++)
             {
-                for (int j = 0; j < list.Length; j++)
-                {
-                    if (list.GetValue(i).Equals(unique.GetValue(j))==false)
-                    {
-                        list.SetValue(list.GetValue(i), index++);
-                        break;
-                    }
+                //System.Console.WriteLine(list.GetValue(i), unique[i]);
+                if (unique.Contains(list[i])==false)
+                { 
+                    unique[index++]= list[i];
                 }
             }
-
-            return list;
-
+            list2=unique;
         }
     }
 }
