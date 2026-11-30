@@ -1,4 +1,5 @@
-﻿using System.Runtime.CompilerServices;
+﻿using System.Collections;
+using System.Runtime.CompilerServices;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace ClassLibrary1
@@ -20,20 +21,9 @@ namespace ClassLibrary1
             char[] list_str = str.ToCharArray();
             string new_str = "";
             for (int i = str.Count() - 1; i >= 0; i--)
-            {
                 new_str += list_str[i];
-            }
             return new_str;
         }
-    }
-    public class List<T>  
-    {
-        List() { }
-
-    }
-    public static class AnyArrayExtension<T>
-    {
-
     }
     public static class ArrayExtension
     {
@@ -41,9 +31,8 @@ namespace ClassLibrary1
             int amount = 0;
             for (int i=0; i < list.Length; i++){
                 if (list[i].Equals(value))
-                {
                     amount++;
-                }
+                
                 //if (list.GetValue(i) == value) // Цікаво чому воно не працює, як бачу з тестів, не працює з непосилальними типами
                 //{
                 //    amount++;
@@ -60,11 +49,22 @@ namespace ClassLibrary1
             {
                 //System.Console.WriteLine(list.GetValue(i), unique[i]);
                 if (unique.Contains(list[i])==false)
-                { 
                     unique[index++]= list[i];
-                }
             }
             list2=unique;
+        }
+    }
+    public class ExtendedDictionaryElement<T, U, V>
+    {
+        public T Key { get; set; }
+        public U Value1 { get; set; }
+        public V Value2 { get; set; }
+
+        public ExtendedDictionaryElement(T key, U value1, V value2)
+        {
+            Key = key;
+            Value1 = value1;
+            Value2 = value2;
         }
     }
 }
